@@ -1,0 +1,10 @@
+{
+  "name": "prefork-framework",
+  "version": "1.0.0",
+  "description": "Pre-fork multi-process framework: master/worker, watchdog, max-request recycling, graceful reload, anti-split-brain lock, structured logging",
+  "main": "index.js",
+  "types": "types/index.d.ts",
+  "dependencies": {
+    "pino": "^9.5.0"
+  }
+}
